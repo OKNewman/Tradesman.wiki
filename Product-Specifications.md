@@ -5,3 +5,9 @@
 * Game has some audio, just for kicks (totally optional)
 
 As with everything else, I'll update this as changes are made.
+
+Spec Notes (To be organized)
+![](https://drive.google.com/file/d/1m8-GiTVkNArT-b-2hbhz1cUjC_C0FGJj/view?usp=sharing)
+
+High-level flow chart(To be revised/remade)
+![](https://drive.google.com/file/d/1JWq6P75JYAVZQXRlpX_uoyRwUOyw77Hn/view?usp=sharing)
